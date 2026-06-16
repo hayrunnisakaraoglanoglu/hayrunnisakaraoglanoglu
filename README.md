@@ -1,6 +1,6 @@
 # Hi, I'm Hayrunnisa 👋
 
-## 💻 Computer Engineering Student
+##  Computer Engineering Student
 
 I am a Computer Engineering student interested in software development, data structures, algorithms, and machine learning.
 
@@ -8,7 +8,7 @@ I focus on building real-world projects using Java and C#, and continuously impr
 
 ---
 
-## 🚀 Technical Skills
+##  Technical Skills
 
 - Java
 - C#
@@ -19,20 +19,20 @@ I focus on building real-world projects using Java and C#, and continuously impr
 
 ---
 
-## 📌 Featured Projects
+##  Featured Projects
 
-### 🔹 Machine Learning Classification System
+###  Machine Learning Classification System
 Java project comparing K-Nearest Neighbors (KNN) and Decision Tree algorithms for classification tasks.
 
-### 🔹 JSON to SQL Converter
+###  JSON to SQL Converter
 C# desktop application using MVVM architecture to convert JSON data into SQL tables.
 
-### 🔹 Console Text Editor
+###  Console Text Editor
 C# console-based text editor using stack-based operations (in progress).
 
 ---
 
-## 🎯 Goals
+##  Goals
 
 - Become proficient in backend development
 - Improve machine learning knowledge
@@ -41,6 +41,6 @@ C# console-based text editor using stack-based operations (in progress).
 
 ---
 
-## 📫 Contact
+##  Contact
 
 - GitHub: @hayrunnisakaraoglanoglu
